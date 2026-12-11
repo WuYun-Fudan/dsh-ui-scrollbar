@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Draggable scrollbars",
+    "description": "Widens and strengthens DSH scrollbars, so the thumb on the right edge is visible and can be dragged instead of scrolling with the wheel only.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

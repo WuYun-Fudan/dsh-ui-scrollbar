@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "可拖动滚动条",
+    "description": "加宽并加深 DSH 各处的滚动条，右侧出现明显可拖动的滑块，长内容不再只能靠鼠标滚轮滑动。",
+    "detail": "docs/DETAIL.md"
+  }
+}

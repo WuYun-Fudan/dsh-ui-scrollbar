@@ -1,0 +1,57 @@
+{
+  "name": "dsh-ui-scrollbar",
+  "version": "1.0.0",
+  "description": "Wider, higher-contrast DSH scrollbars: the right-hand thumb becomes visible and draggable instead of wheel-only scrolling",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": {
+    "name": "WuYun-Fudan",
+    "url": "https://github.com/WuYun-Fudan"
+  },
+  "homepage": "https://github.com/WuYun-Fudan/dsh-ui-scrollbar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WuYun-Fudan/dsh-ui-scrollbar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WuYun-Fudan/dsh-ui-scrollbar/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "scrollbar",
+    "usability"
+  ],
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}
