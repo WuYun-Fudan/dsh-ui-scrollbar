@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "title": {
+    "en": "WuYun-Fudan DSH plugins",
+    "zh": "WuYun-Fudan 的 DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-ui-scrollbar",
+      "title": {
+        "en": "Draggable scrollbars",
+        "zh": "可拖动滚动条"
+      },
+      "description": {
+        "en": "Widens and strengthens DSH scrollbars, so the thumb on the right edge is visible and can be dragged instead of scrolling with the wheel only.",
+        "zh": "加宽并加深 DSH 各处的滚动条，右侧出现明显可拖动的滑块，长内容不再只能靠鼠标滚轮滑动。"
+      },
+      "icon": "icon.svg",
+      "author": "WuYun-Fudan",
+      "homepage": "https://github.com/WuYun-Fudan/dsh-ui-scrollbar#readme",
+      "repository": {
+        "url": "https://github.com/WuYun-Fudan/dsh-ui-scrollbar"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796965168,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/WuYun-Fudan/dsh-ui-scrollbar",
+            "commit": "d2a1ae2038bef5648f07d40b3537aaf05d3138a4"
+          }
+        }
+      ]
+    }
+  ]
+}
